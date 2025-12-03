@@ -1,0 +1,10 @@
+appId: com.bitbutler.app
+---
+- launchApp
+- assertVisible: "BitButler"
+- assertVisible: "Your crypto assistant on Lisk"
+- tapOn: "Enter Lisk wallet address"
+- inputText: "lsk24cd35u4jdq8szo3pnsqe5dsxwrnazyqqqg5eu"
+- tapOn: "Connect Wallet"
+- assertVisible: "Chat"
+- assertVisible: "Wallet"

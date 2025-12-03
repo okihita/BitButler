@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "BitButler",
+    "slug": "bitbutler",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bitbutler.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera access is required to scan QR codes for wallet addresses"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.bitbutler.app",
+      "permissions": ["CAMERA"],
+      "newArchEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "./plugins/withGradleVersion.js",
+      "./plugins/withNdkVersion.js",
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow BitButler to scan QR codes for wallet addresses"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
